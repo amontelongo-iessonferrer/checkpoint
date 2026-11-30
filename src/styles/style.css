@@ -1,4 +1,66 @@
-/* General styles file, will link other files and set general properties of sites */
+/* General styles file, will link other files and set general properties and variables of the sites */
+/* I do this to facilitate development by keeping things organized and consistent*/
+
+@import url("./header.css");
+/* @import url("./main.css"); */
+@import url("./footer.css");
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&display=swap');
+
+:root {
+    /*  
+    ======
+    COLORS 
+    ====== 
+    */
+
+    /* Backgrounds and cards */
+    --bg-primary: #090D18;
+    --bg-secondary: #101827;
+    --bg-elevated: #222F45;
+    --bg-card: #192538;
+    --bg-card-hover: #293951;
+    --border-primary: #292A33;
+    --border-secondary: #383A46;
+    --border-card: #34445B;
+
+    /* Gold */
+    --gold-primary: #E2BD76;
+    --gold-hover: #F0D49B;
+    --gold-muted: #BE965A;
+
+    /* Functional */
+    /* Blue */
+    --bg-blue: #4F8FE8;
+    --hover-blue: #70A8F5;
+    --border-blue: #376BB5;
+    /* Purple */
+    --bg-purple: #A78BDF;
+    --hover-purple: #BCA5ED;
+    --border-purple: #8065B8;
+    /* Red */
+    --bg-red: #E45D68;
+    --hover-red: #F17B84;
+    --border-red: #B94350;
+    /* Green */
+    --bg-green: #42B98B;
+    --hover-green: #65D3A8;
+    --border-green: #308A68;
+    /* Orange */
+    --bg-orange: #E5A34B;
+    --hover-orange: #F2BA6A;
+    --border-orange: #B87932;
+    /* Disabled */
+    --bg-disabled: #293951;
+    --border-disabled: #34445B;
+
+    /* Text */
+    --text-primary: #F4F0E6;
+    --text-secondary: #A9B5C9;
+    --text-muted: #718096;
+
+}
+
 
 * {
     box-sizing: border-box;
@@ -6,4 +68,11 @@
     margin: 0;
 }
 
-body {}
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: "Inter", sans-serif;
+}

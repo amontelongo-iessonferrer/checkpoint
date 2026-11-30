@@ -1,0 +1,164 @@
+footer {
+    width: 100%;
+    margin-top: auto;
+    padding: 45px 10% 20px;
+    background-color: var(--bg-secondary);
+    border-top: 1px solid var(--border-primary);
+
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    column-gap: 40px;
+    row-gap: 40px;
+}
+
+/* Branding */
+
+.footer-branding .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.footer-branding .logo-image {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.footer-branding .logo-name {
+    font-family: "Manrope", sans-serif;
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--gold-primary);
+}
+
+.logo-motto {
+    margin-top: 12px;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+/* Discover */
+
+.footer-discover {
+    padding: 0 40px;
+    border-left: 1px solid var(--border-secondary);
+    border-right: 1px solid var(--border-secondary);
+
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.footer-discover h2,
+.footer-resources h2 {
+    font-family: "Manrope", sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.discover-links {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+/* Resources */
+
+.footer-resources {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* Shared links */
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-links a {
+    width: fit-content;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.footer-links a:hover {
+    transform: scale(1.1);
+    text-shadow: 0 0 5px currentColor;
+}
+
+.discover-links .footer-links a:hover {
+    color: var(--gold-hover);
+}
+
+.footer-resources .footer-links a:hover {
+    color: var(--hover-blue);
+}
+
+/* Bottom section */
+
+.footer-bottom {
+    grid-column: 1 / -1;
+    padding-top: 20px;
+    border-top: 1px solid var(--border-primary);
+
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+
+    color: var(--text-muted);
+    font-size: 0.8rem;
+}
+
+/* Responsive */
+
+@media (max-width: 850px) {
+    footer {
+        grid-template-columns: 1fr;
+        row-gap: 30px;
+        padding: 35px 7% 20px;
+        text-align: center;
+    }
+
+    .footer-branding,
+    .footer-discover,
+    .footer-resources {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-branding {
+        grid-column: 1 / -1;
+    }
+
+    .footer-discover {
+        width: 100%;
+        border-left: none;
+        border-right: none;
+        border-top: 1px solid var(--border-secondary);
+        border-bottom: 1px solid var(--border-secondary);
+        padding: 25px 0;
+    }
+
+    .discover-links {
+        justify-content: space-between;
+        width: 100%;
+    }
+
+    .footer-links {
+        align-items: center;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+    }
+}

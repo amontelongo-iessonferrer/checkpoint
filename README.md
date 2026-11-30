@@ -20,7 +20,7 @@ The project is currently in its initial development stage.
 ## Tech Stack
 
 - Vite
-- TypeScript
+- JavaScript
 - HTML5
 - CSS3
 
