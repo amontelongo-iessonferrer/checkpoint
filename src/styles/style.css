@@ -1,0 +1,9 @@
+/* General styles file, will link other files and set general properties of sites */
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {}
