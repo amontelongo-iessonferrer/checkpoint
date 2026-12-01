@@ -1,3 +1,4 @@
+/* Shared site header: logo, primary navigation, and account links. */
 header {
     width: 100%;
     padding: 1.1rem 8%;
@@ -30,11 +31,21 @@ header {
     transition: .2s
 }
 
-.header-navigation nav a:hover,
-.header-navigation nav a.current {
+.header-navigation nav a:hover {
     background: var(--bg-blue-transparent);
+    box-shadow: 0 0 5px #E2BD7650;
+    transform: scale(1.05);
+}
+
+.header-navigation nav a.current {
+    background: var(--gold-transparent)
+}
+
+.header-navigation nav a.current:hover {
+    filter: brightness(1.12);
     box-shadow: 0 0 5px #E2BD7650
 }
+
 
 .header-registration {
     display: flex;
@@ -73,6 +84,7 @@ header {
     border: 1px solid var(--gold-muted)
 }
 
+/* Stack header sections on tablet and smaller screens. */
 @media(max-width:850px) {
     header {
         flex-direction: column;

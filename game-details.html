@@ -1,142 +1,125 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Game Details | Checkpoint</title>
-    <link rel="icon" type="image/png" href="/logo-checkpoint.png" />
-    <script
-      src="https://kit.fontawesome.com/0fc2f8f7a9.js"
-      crossorigin="anonymous"
-    ></script>
-    <link rel="stylesheet" href="src/styles/style.css" />
-  </head>
 
-  <body>
-    <header>
-      <section class="branding">
-        <a class="logo" href="index.html">
-          <img
-            src="/logo-checkpoint.png"
-            alt="Checkpoint logo"
-            class="logo-image"
-          />
-          <span class="logo-name">Checkpoint</span>
-        </a>
-      </section>
-      <section class="header-navigation">
-        <nav aria-label="Main navigation">
-          <a href="index.html">Home</a>
-          <a href="games.html" class="current" aria-current="page">Games</a>
-          <a href="news.html">News</a>
-        </nav>
-      </section>
-      <section class="header-registration">
-        <a class="auth-button" id="button-register" href="register.html">
-          Sign up
-        </a>
-        <p>or</p>
-        <a class="auth-button" id="button-sign-in" href="login.html">Login</a>
-      </section>
-    </header>
-    <main>
-      <section class="page-intro">
-        <span class="eyebrow">GAME DETAILS</span>
-        <p>
-          <a href="games.html">Games</a>
-          / Game Title
-        </p>
-      </section>
-      <section class="page-content">
-        <div class="detail-layout">
-          <img
-            class="detail-cover"
-            src="/game-placeholder.png"
-            alt="Game cover"
-          />
-          <div class="detail-panel">
-            <span class="eyebrow">ACTION · ADVENTURE</span>
-            <h1>Game Title</h1>
-            <p class="muted">
-              Developed by Developer Studio · Published by Publisher
-            </p>
-            <div class="detail-meta">
-              <span class="pill">PC</span>
-              <span class="pill">PlayStation</span>
-              <span class="pill">Adventure</span>
-              <span class="pill">Single-player</span>
-            </div>
-            <p>This is a placeholder description for a selected game.</p>
-            <p>
-              <strong>Release date:</strong>
-              12 October 2026
-            </p>
-            <div class="action-row">
-              <a class="small-button primary" href="login.html">
-                + Add to wishlist
-              </a>
-              <a class="small-button" href="login.html">
-                <i class="fa-regular fa-heart"></i>
-                Add to favorites
-              </a>
-            </div>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Game Details | Checkpoint</title>
+  <link rel="icon" type="image/png" href="/logo-checkpoint.png" />
+  <script src="https://kit.fontawesome.com/0fc2f8f7a9.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="src/styles/style.css" />
+</head>
+
+<body>
+  <header>
+    <section class="branding">
+      <a class="logo" href="index.html">
+        <img src="/logo-checkpoint.png" alt="Checkpoint logo" class="logo-image" />
+        <span class="logo-name">Checkpoint</span>
+      </a>
+    </section>
+    <section class="header-navigation">
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="games.html" class="current">Games</a>
+        <a href="news.html">News</a>
+      </nav>
+    </section>
+    <section class="header-registration">
+      <a class="auth-button" id="button-register" href="register.html">
+        Sign up
+      </a>
+      <p>or</p>
+      <a class="auth-button" id="button-sign-in" href="login.html">Log in</a>
+    </section>
+  </header>
+  <main>
+    <section class="page-intro">
+      <span class="eyebrow">GAME DETAILS</span>
+      <p>
+        <a href="games.html">Games</a>
+        / Game Title
+      </p>
+    </section>
+    <section class="page-content">
+      <div class="detail-layout">
+        <img class="detail-cover" src="/game-placeholder.png" alt="Game cover" />
+        <div class="detail-panel">
+          <span class="eyebrow">ACTION · ADVENTURE</span>
+          <h1>Game Title</h1>
+          <p class="muted">
+            Developed by Developer Studio · Published by Publisher
+          </p>
+          <div class="detail-meta">
+            <span class="pill">PC</span>
+            <span class="pill">PlayStation</span>
+            <span class="pill">Adventure</span>
+            <span class="pill">Single-player</span>
+          </div>
+          <p>This is a placeholder description for a selected game.</p>
+          <p>
+            <strong>Release date:</strong>
+            12 October 2026
+          </p>
+          <div class="action-row">
+            <a class="small-button primary" href="login.html">
+              + Add to wishlist
+            </a>
+            <a class="small-button" href="login.html">
+              <i class="fa-regular fa-heart"></i>
+              Add to favorites
+            </a>
           </div>
         </div>
-        <div class="panel" style="margin-top: 30px">
-          <h2>About this game</h2>
-          <p class="muted">
-            More detailed information, screenshots and system requirements can
-            be displayed here.
-          </p>
-        </div>
-      </section>
-    </main>
-    <footer>
-      <section class="branding">
-        <a class="logo" href="index.html">
-          <img
-            src="/logo-checkpoint.png"
-            alt="Checkpoint logo"
-            class="logo-image"
-          />
-          <span class="logo-name">Checkpoint</span>
-        </a>
-        <p class="logo-motto">Your games. Your world.</p>
-      </section>
-      <section class="footer-discover">
-        <h2>Discover</h2>
-        <div class="discover-links">
-          <nav class="footer-links">
-            <a href="index.html">Home</a>
-            <a href="games.html">Games</a>
-            <a href="news.html">News</a>
-          </nav>
-          <nav class="footer-links">
-            <a href="profile.html">Profile</a>
-            <a href="wishlists.html">Wishlists</a>
-            <a href="favorites.html">Favorites</a>
-          </nav>
-        </div>
-      </section>
-      <section class="footer-resources">
-        <h2>Resources</h2>
-        <nav class="footer-links">
-          <a
-            href="https://github.com/amontelongo-iessonferrer/checkpoint"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <i class="fa-brands fa-github"></i>
-            GitHub Repository
-          </a>
-          <span>Credits</span>
-          <span>Contact</span>
-        </nav>
-      </section>
-      <div class="footer-bottom">
-        <p>&copy; 2026 Checkpoint by Alejandro Uriel M.</p>
-        <p>Developed as an educational project.</p>
       </div>
-    </footer>
-  </body>
+      <div class="panel game-description-panel">
+        <h2>About this game</h2>
+        <p class="muted">
+          More detailed information, screenshots and system requirements can
+          be displayed here.
+        </p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <section class="branding">
+      <a class="logo" href="index.html">
+        <img src="/logo-checkpoint.png" alt="Checkpoint logo" class="logo-image" />
+        <span class="logo-name">Checkpoint</span>
+      </a>
+      <p class="logo-motto">Your games. Your world.</p>
+    </section>
+    <section class="footer-discover">
+      <h2>Discover</h2>
+      <div class="discover-links">
+        <nav class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="games.html">Games</a>
+          <a href="news.html">News</a>
+        </nav>
+        <nav class="footer-links">
+          <a href="profile.html">Profile</a>
+          <a href="wishlists.html">Wishlists</a>
+          <a href="favorites.html">Favorites</a>
+        </nav>
+      </div>
+    </section>
+    <section class="footer-resources">
+      <h2>Resources</h2>
+      <nav class="footer-links">
+        <a href="https://github.com/amontelongo-iessonferrer/checkpoint" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-github"></i>
+          GitHub Repository
+        </a>
+        <span>Credits</span>
+        <span>Contact</span>
+      </nav>
+    </section>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Checkpoint by Alejandro Uriel M.</p>
+      <p>Developed as an educational project.</p>
+    </div>
+  </footer>
+</body>
+
 </html>

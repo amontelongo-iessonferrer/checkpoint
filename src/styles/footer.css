@@ -1,3 +1,4 @@
+/* Shared site footer: brand, discovery links, and resources. */
 footer {
     width: 100%;
     margin-top: auto;
@@ -73,6 +74,7 @@ footer {
     color: var(--hover-blue)
 }
 
+/* Copyright and project note span the full footer width. */
 .footer-bottom {
     grid-column: 1/-1;
     padding-top: 20px;
@@ -85,6 +87,7 @@ footer {
 }
 
 @media(max-width:850px) {
+    /* Put footer columns into a centered vertical layout on small screens. */
     footer {
         grid-template-columns: 1fr;
         row-gap: 30px;

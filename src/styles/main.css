@@ -1,3 +1,4 @@
+/* Landing page: hero copy, calls to action, and featured artwork. */
 main section {
     padding: 72px 10%
 }
@@ -89,6 +90,7 @@ main section {
     opacity: .85
 }
 
+/* Landing page: featured game cards. */
 .featured-games {
     background: var(--bg-secondary)
 }
@@ -154,6 +156,7 @@ main section {
     font-size: .85rem
 }
 
+/* Landing page: feature summaries and final sign-up callout. */
 .features-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -199,6 +202,7 @@ main section {
 }
 
 @media(max-width:850px) {
+    /* Reduce section spacing and stack the home-page content. */
     main section {
         padding: 55px 7%
     }

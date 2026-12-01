@@ -1,3 +1,4 @@
+/* Shared intro and content spacing for catalogue, news, profile, and collection pages. */
 .page-intro {
     padding: 58px 10% 35px
 }
@@ -18,7 +19,7 @@
 }
 
 
-
+/* Search, filter, and sort controls used above page listings. */
 .toolbar {
     display: flex;
     flex-wrap: wrap;
@@ -52,6 +53,7 @@
     border-color: var(--gold-primary)
 }
 
+/* Responsive grids and card surfaces for game and news listings. */
 .cards-grid {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -136,6 +138,7 @@
     padding: 14px
 }
 
+/* Reusable panels and profile layout. */
 .section-title {
     font: 700 1.45rem Manrope, sans-serif;
     margin-bottom: 20px
@@ -243,6 +246,7 @@
     font-weight: 700
 }
 
+/* Wishlist cards and game/news detail layouts. */
 .list-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -333,6 +337,7 @@
 }
 
 @media(max-width:900px) {
+    /* Reduce the number of cards per row on medium screens. */
     .cards-grid {
         grid-template-columns: repeat(3, minmax(0, 1fr))
     }
@@ -344,6 +349,7 @@
 }
 
 @media(max-width:650px) {
+    /* Narrow page gutters and stack profile/detail columns on phones. */
     .page-intro {
         padding: 42px 7% 25px
     }
@@ -376,4 +382,36 @@
     .list-grid {
         grid-template-columns: 1fr
     }
+}
+
+/* ONE OFF STYLES */
+.game-description-panel {
+    margin-top: 30px
+}
+
+.profile-edit-panel {
+    max-width: 720px;
+    margin: auto
+}
+
+.profile-action-row {
+    justify-content: center
+}
+
+.favorite-icon {
+    color: var(--bg-red)
+}
+
+.article-cover {
+    min-height: 260px;
+    border-radius: 10px
+}
+
+.article-date {
+    margin-top: 25px
+}
+
+.article-title {
+    font: 800 clamp(2rem, 4vw, 3rem) Manrope, sans-serif;
+    margin: 12px 0
 }

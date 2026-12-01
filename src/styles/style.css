@@ -1,3 +1,4 @@
+/* Shared entry point: fonts and component styles used by every HTML page. */
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap');
 @import url("./header.css");
 @import url("./main.css");
@@ -5,6 +6,7 @@
 @import url("./pages.css");
 @import url("./auth.css");
 
+/* Theme tokens shared across the site. */
 :root {
     --bg-primary: #090D18;
     --bg-secondary: #101827;
@@ -34,6 +36,7 @@
     --text-muted: #718096
 }
 
+/* Base layout and browser-default normalization. */
 * {
     box-sizing: border-box;
     margin: 0;
@@ -65,6 +68,7 @@ textarea {
     font: inherit
 }
 
+/* Brand mark shared by the header and footer. */
 .branding .logo {
     display: flex;
     align-items: center;
