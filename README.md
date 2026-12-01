@@ -1,35 +1,19 @@
-# Checkpoint
+# Checkpoint — Frontend Prototype
 
-A modern gaming platform focused on discovering video games, managing personal collections and keeping up with the gaming community.
+Static HTML/CSS prototype for the Checkpoint gaming discovery platform.
 
-## Overview
+## Pages
 
-Checkpoint aims to provide a central place for gamers to explore video games, create personal wishlists, save favourite titles and access relevant gaming information.
+- `index.html` — landing page
+- `games.html` and `game-details.html` -- catalogue and game detail
+- `news.html` and `news-details.html` -- news listing and article
+- `profile.html` and `edit-profile.html` -- profile and editing mockup
+- `wishlists.html` and `wishlist-details.html` -- wishlist collections and one wishlist
+- `favorites.html` -- favorites collection
+- `login.html` and `register.html` -- authentication mockups
 
-The project is currently in its initial development stage.
+## Structure
 
-## Planned Features
+`src/styles/` contains shared stylesheets. `public/` contains the supplied logo and game placeholder images.
 
-- **Game Catalogue:** Browse and discover video games.
-- **Game Information:** Explore detailed information about individual games.
-- **Wishlist:** Save games you're interested in playing or purchasing.
-- **Favourites:** Create a personal collection of favourite games.
-- **User Profiles:** Manage personal information and gaming collections.
-- **Gaming News:** Stay updated with the latest gaming news and announcements.
-
-## Tech Stack
-
-- Vite
-- JavaScript
-- HTML5
-- CSS3
-
-## Project Status
-
-<code> In Development </code>
-
-The project is currently at its initial setup stage. Features and functionality will be implemented progressively.
-
-## License
-
-This project is developed for educational purposes.
+Open `index.html` using VS Code Live Server or another local static server. All forms, searches, filters and account actions are visual only; there is no backend or persistent functionality yet.

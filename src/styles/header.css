@@ -1,39 +1,102 @@
 header {
     width: 100%;
-    margin-bottom: auto;
-    padding: 20px 8% 45px;
-    background-color: var(--bg-secondary);
+    padding: 1.1rem 8%;
+    background: var(--bg-secondary);
     border-bottom: 1px solid var(--border-primary);
-
     display: flex;
-    justify-content: space-evenly;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5rem
 }
 
-/* Registration */
+.header-navigation {
+    flex: 1;
+    min-width: 0
+}
+
+.header-navigation nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(.4rem, 1.5vw, 1.25rem)
+}
+
+.header-navigation nav a {
+    padding: .65rem 1rem;
+    border-radius: 5px;
+    text-decoration: none;
+    color: var(--text-primary);
+    font-weight: 700;
+    transition: .2s
+}
+
+.header-navigation nav a:hover,
+.header-navigation nav a.current {
+    background: var(--bg-blue-transparent);
+    box-shadow: 0 0 5px #E2BD7650
+}
 
 .header-registration {
     display: flex;
-    flex-direction: column;
     align-items: center;
+    gap: .5rem;
+    flex-shrink: 0
+}
 
-    p {
-        color: var(--text-secondary);
-    }
+.header-registration p {
+    color: var(--text-secondary);
+    font-size: .85rem
 }
 
 .auth-button {
-    width: 80px;
-    padding: 4px;
+    min-width: 5.5rem;
+    padding: .55rem .8rem;
+    border-radius: 4px;
     color: var(--text-primary);
-    border-radius: 3px;
+    font-weight: 700;
+    text-decoration: none;
+    text-align: center
+}
+
+.auth-button:hover {
+    filter: brightness(1.12)
 }
 
 #button-register {
-    background-color: var(--bg-blue);
-    border: 1px solid var(--border-blue);
+    background: var(--bg-blue);
+    border: 1px solid var(--border-blue)
 }
 
 #button-sign-in {
-    background-color: var(--gold-primary);
-    border: 1px solid var(--gold-muted);
+    background: var(--gold-primary);
+    color: var(--bg-primary);
+    border: 1px solid var(--gold-muted)
+}
+
+@media(max-width:850px) {
+    header {
+        flex-direction: column;
+        padding: 1.2rem 5%;
+        gap: 1rem
+    }
+
+    .header-navigation {
+        width: 100%;
+        flex: none
+    }
+
+    .header-navigation nav {
+        flex-wrap: wrap
+    }
+}
+
+@media(max-width:480px) {
+    .header-navigation nav {
+        gap: .15rem
+    }
+
+    .header-navigation nav a {
+        padding: .55rem .65rem;
+        font-size: .9rem
+    }
 }

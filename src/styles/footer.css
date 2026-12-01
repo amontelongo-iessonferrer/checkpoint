@@ -2,142 +2,123 @@ footer {
     width: 100%;
     margin-top: auto;
     padding: 45px 10% 20px;
-    background-color: var(--bg-secondary);
+    background: var(--bg-secondary);
     border-top: 1px solid var(--border-primary);
-
     display: grid;
     grid-template-columns: 1fr 2fr 1fr;
     column-gap: 40px;
-    row-gap: 40px;
+    row-gap: 40px
 }
-
-/* Branding */
 
 .logo-motto {
     margin-top: 12px;
     color: var(--text-secondary);
-    font-size: 0.9rem;
+    font-size: .9rem
 }
-
-/* Discover */
 
 .footer-discover {
     padding: 0 40px;
     border-left: 1px solid var(--border-secondary);
     border-right: 1px solid var(--border-secondary);
-
     display: flex;
     flex-direction: column;
-    gap: 18px;
+    gap: 18px
 }
 
 .footer-discover h2,
 .footer-resources h2 {
-    font-family: "Manrope", sans-serif;
-    font-size: 1rem;
-    font-weight: 700;
-    color: var(--text-primary);
+    font: 700 1rem Manrope, sans-serif
 }
 
 .footer-discover h2 {
-    text-align: center;
+    text-align: center
 }
 
 .discover-links {
     display: flex;
-    justify-content: space-around;
+    justify-content: space-around
 }
-
-/* Resources */
 
 .footer-resources {
     display: flex;
     flex-direction: column;
-    gap: 18px;
+    gap: 18px
 }
-
-/* Shared links */
 
 .footer-links {
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    gap: 12px
 }
 
-.footer-links a {
+.footer-links a,
+.footer-links span {
     width: fit-content;
     color: var(--text-secondary);
-    font-size: 0.9rem;
+    font-size: .9rem;
     text-decoration: none;
-    transition: all 0.2s ease;
+    transition: transform .2s, color .2s, text-shadow .2s
 }
 
 .footer-links a:hover {
-    transform: scale(1.1);
-    text-shadow: 0 0 5px currentColor;
+    transform: scale(1.08);
+    text-shadow: 0 0 5px currentColor
 }
 
 .discover-links .footer-links a:hover {
-    color: var(--gold-hover);
+    color: var(--gold-hover)
 }
 
 .footer-resources .footer-links a:hover {
-    color: var(--hover-blue);
+    color: var(--hover-blue)
 }
 
-/* Bottom section */
-
 .footer-bottom {
-    grid-column: 1 / -1;
+    grid-column: 1/-1;
     padding-top: 20px;
     border-top: 1px solid var(--border-primary);
-
     display: flex;
     justify-content: space-between;
     gap: 15px;
-
     color: var(--text-muted);
-    font-size: 0.8rem;
+    font-size: .8rem
 }
 
-/* Responsive */
-
-@media (max-width: 850px) {
+@media(max-width:850px) {
     footer {
         grid-template-columns: 1fr;
         row-gap: 30px;
         padding: 35px 7% 20px;
-        text-align: center;
+        text-align: center
     }
 
     .footer-discover,
     .footer-resources {
         display: flex;
         flex-direction: column;
-        align-items: center;
+        align-items: center
     }
-
 
     .footer-discover {
         width: 100%;
-        border-left: none;
-        border-right: none;
+        border: 0;
         border-top: 1px solid var(--border-secondary);
         border-bottom: 1px solid var(--border-secondary);
-        padding: 25px 0;
+        padding: 25px 0
     }
 
     .discover-links {
         width: 100%;
+        justify-content: space-evenly
     }
 
     .footer-links {
-        align-items: center;
+        align-items: center
     }
 
     .footer-bottom {
         flex-direction: column;
         align-items: center;
-        gap: 8px;
+        gap: 8px
     }
 }

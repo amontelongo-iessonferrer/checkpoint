@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up | Checkpoint</title>
+  <link rel="icon" type="image/png" href="/logo-checkpoint.png" />
+  <script src="https://kit.fontawesome.com/0fc2f8f7a9.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="src/styles/style.css" />
+</head>
+
+<body>
+  <header>
+    <section class="branding">
+      <a class="logo" href="index.html">
+        <img src="/logo-checkpoint.png" alt="Checkpoint logo" class="logo-image" />
+        <span class="logo-name">Checkpoint</span>
+      </a>
+    </section>
+    <section class="header-navigation">
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="games.html">Games</a>
+        <a href="news.html">News</a>
+      </nav>
+    </section>
+    <section class="header-registration">
+      <a class="auth-button" id="button-register" href="register.html"> Sign up </a>
+      <p>or</p>
+      <a class="auth-button" id="button-sign-in" href="login.html">Login</a>
+    </section>
+  </header>
+  <main>
+    <section class="auth-page">
+      <div class="auth-card">
+        <span class="eyebrow">JOIN CHECKPOINT</span>
+        <h1>Create an account</h1>
+        <p>Start building your personal gaming collection.</p>
+        <form class="auth-form">
+          <label for="username">Username</label>
+          <input type="text" name="username" id="username" class="form-control" placeholder="Choose a username"
+            autocomplete="username" required />
+
+          <label for="email">Email address</label>
+          <input type="email" name="email" id="email" placeholder="you@example.com" class="form-control"
+            autocomplete="email" required />
+
+          <label for="password">Password</label>
+          <input type="password" name="password" id="password" placeholder="Create a password" class="form-control"
+            autocomplete="new-password" required />
+
+          <label for="confirm">Confirm password</label>
+          <input type="password" name="confirm" id="confirm" placeholder="Enter your password again"
+            class="form-control" autocomplete="new-password" required />
+
+          <button class="button-primary" type="submit">Create account</button>
+        </form>
+        <p class="auth-switch">
+          Already have an account?
+          <a href="login.html">Login</a>
+        </p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <section class="branding">
+      <a class="logo" href="index.html">
+        <img src="/logo-checkpoint.png" alt="Checkpoint logo" class="logo-image" />
+        <span class="logo-name">Checkpoint</span>
+      </a>
+      <p class="logo-motto">Your games. Your world.</p>
+    </section>
+    <section class="footer-discover">
+      <h2>Discover</h2>
+      <div class="discover-links">
+        <nav class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="games.html">Games</a>
+          <a href="news.html">News</a>
+        </nav>
+        <nav class="footer-links">
+          <a href="profile.html">Profile</a>
+          <a href="wishlists.html">Wishlists</a>
+          <a href="favorites.html">Favorites</a>
+        </nav>
+      </div>
+    </section>
+    <section class="footer-resources">
+      <h2>Resources</h2>
+      <nav class="footer-links">
+        <a href="https://github.com/amontelongo-iessonferrer/checkpoint" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-github"></i>
+          GitHub Repository
+        </a>
+        <span>Credits</span>
+        <span>Contact</span>
+      </nav>
+    </section>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Checkpoint by Alejandro Uriel M.</p>
+      <p>Developed as an educational project.</p>
+    </div>
+  </footer>
+</body>
+
+</html>

@@ -1,0 +1,379 @@
+.page-intro {
+    padding: 58px 10% 35px
+}
+
+.page-intro h1 {
+    font: 800 clamp(2rem, 4vw, 3rem) Manrope, sans-serif;
+    margin: 10px 0
+}
+
+.page-intro p {
+    color: var(--text-secondary);
+    line-height: 1.7;
+    max-width: 720px
+}
+
+.page-content {
+    padding: 20px 10% 75px
+}
+
+
+
+.toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 28px
+}
+
+.toolbar input,
+.toolbar select,
+.form-control {
+    background: var(--bg-card);
+    color: var(--text-primary);
+    border: 1px solid var(--border-card);
+    border-radius: 5px;
+    padding: 12px 14px;
+    outline: none
+}
+
+.toolbar input {
+    flex: 1;
+    min-width: 200px
+}
+
+.toolbar select {
+    min-width: 160px
+}
+
+.toolbar input:focus,
+.toolbar select:focus,
+.form-control:focus {
+    border-color: var(--gold-primary)
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px
+}
+
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px
+}
+
+.news-card,
+.panel,
+.profile-card,
+.list-card,
+.detail-panel {
+    background: var(--bg-card);
+    border: 1px solid var(--border-card);
+    border-radius: 9px;
+    overflow: hidden
+}
+
+.news-card {
+    text-decoration: none;
+    transition: transform .2s, border-color .2s
+}
+
+.news-card:hover,
+.list-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--gold-muted)
+}
+
+.news-art {
+    min-height: 150px;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(135deg, #263a57, #111a2b);
+    color: var(--gold-primary);
+    font-size: 2.5rem
+}
+
+.news-card-body {
+    padding: 20px
+}
+
+.eyebrow {
+    color: var(--gold-primary);
+    font-size: .72rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase
+}
+
+.news-card h3 {
+    font: 700 1.15rem Manrope, sans-serif;
+    margin: 10px 0
+}
+
+.news-card p,
+.muted {
+    color: var(--text-secondary);
+    line-height: 1.6;
+    font-size: .9rem
+}
+
+.card-meta {
+    color: var(--text-muted);
+    font-size: .8rem;
+    margin-top: 15px
+}
+
+.game-tile img {
+    width: 100%;
+    aspect-ratio: 3/4;
+    object-fit: cover;
+    display: block
+}
+
+.game-tile .game-info {
+    padding: 14px
+}
+
+.section-title {
+    font: 700 1.45rem Manrope, sans-serif;
+    margin-bottom: 20px
+}
+
+.panel {
+    padding: 25px
+}
+
+.panel+.panel {
+    margin-top: 20px
+}
+
+.panel h2 {
+    font: 700 1.2rem Manrope, sans-serif;
+    margin-bottom: 15px
+}
+
+.profile-layout {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 25px;
+    align-items: start
+}
+
+.profile-side {
+    display: grid;
+    gap: 20px;
+    align-content: start
+}
+
+.profile-card {
+    padding: 28px;
+    text-align: center
+}
+
+.avatar {
+    width: 105px;
+    height: 105px;
+    border-radius: 50%;
+    margin: 0 auto 15px;
+    display: grid;
+    place-items: center;
+    background: var(--bg-elevated);
+    color: var(--gold-primary);
+    font: 800 2rem Manrope, sans-serif
+}
+
+.profile-card h2 {
+    font: 700 1.3rem Manrope, sans-serif
+}
+
+.profile-card p {
+    color: var(--text-secondary);
+    margin-top: 7px;
+    font-size: .9rem
+}
+
+.profile-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-top: 22px
+}
+
+.stat {
+    padding: 13px 5px;
+    background: var(--bg-secondary);
+    border-radius: 6px
+}
+
+.stat strong {
+    display: block;
+    color: var(--gold-primary);
+    font-size: 1.2rem
+}
+
+.stat span {
+    color: var(--text-muted);
+    font-size: .7rem
+}
+
+.action-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px
+}
+
+.small-button {
+    display: inline-block;
+    padding: 9px 13px;
+    border: 1px solid var(--border-card);
+    border-radius: 5px;
+    text-decoration: none;
+    color: var(--text-primary);
+    font-size: .85rem;
+    background: transparent
+}
+
+.small-button.primary {
+    background: var(--gold-primary);
+    border-color: var(--gold-muted);
+    color: var(--bg-primary);
+    font-weight: 700
+}
+
+.list-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px
+}
+
+.list-card {
+    padding: 22px;
+    text-decoration: none;
+    transition: transform .2s, border-color .2s
+}
+
+.list-card h3 {
+    font: 700 1.1rem Manrope, sans-serif;
+    margin: 12px 0 8px
+}
+
+.list-card p {
+    color: var(--text-secondary);
+    font-size: .88rem;
+    line-height: 1.5
+}
+
+.list-count {
+    color: var(--gold-primary);
+    font-size: .82rem;
+    margin-top: 15px
+}
+
+.detail-layout {
+    display: grid;
+    grid-template-columns: minmax(220px, 300px) 1fr;
+    gap: 30px;
+    align-items: start
+}
+
+.detail-cover {
+    width: 100%;
+    border-radius: 9px;
+    border: 1px solid var(--border-card)
+}
+
+.detail-panel {
+    padding: 28px
+}
+
+.detail-panel h1 {
+    font: 800 clamp(1.8rem, 4vw, 2.7rem) Manrope, sans-serif;
+    margin: 10px 0
+}
+
+.detail-panel p {
+    color: var(--text-secondary);
+    line-height: 1.8;
+    margin: 14px 0
+}
+
+.detail-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin: 18px 0
+}
+
+.pill {
+    background: var(--bg-elevated);
+    border: 1px solid var(--border-card);
+    color: var(--text-secondary);
+    border-radius: 30px;
+    padding: 7px 12px;
+    font-size: .8rem
+}
+
+.article-body {
+    max-width: 850px;
+    margin: auto
+}
+
+.article-body h2 {
+    font: 700 1.4rem Manrope, sans-serif;
+    margin: 30px 0 12px
+}
+
+.article-body p {
+    color: var(--text-secondary);
+    line-height: 1.9;
+    margin: 14px 0
+}
+
+@media(max-width:900px) {
+    .cards-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr))
+    }
+
+    .news-grid,
+    .list-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+    }
+}
+
+@media(max-width:650px) {
+    .page-intro {
+        padding: 42px 7% 25px
+    }
+
+    .page-content {
+        padding: 15px 7% 55px
+    }
+
+    .cards-grid,
+    .news-grid,
+    .list-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 13px
+    }
+
+    .profile-layout,
+    .detail-layout {
+        grid-template-columns: 1fr
+    }
+
+    .detail-cover {
+        max-width: 260px
+    }
+}
+
+@media(max-width:420px) {
+
+    .cards-grid,
+    .news-grid,
+    .list-grid {
+        grid-template-columns: 1fr
+    }
+}

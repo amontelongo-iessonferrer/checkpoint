@@ -1,0 +1,241 @@
+main section {
+    padding: 72px 10%
+}
+
+.hero {
+    min-height: 440px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    background: radial-gradient(ellipse at 80% 50%, #29395155, transparent 60%)
+}
+
+.hero-content {
+    max-width: 600px
+}
+
+.hero-tag,
+.section-tag {
+    color: var(--gold-primary);
+    font-size: .75rem;
+    font-weight: 700;
+    letter-spacing: 2px
+}
+
+.hero h1 {
+    margin: 20px 0;
+    font: 800 clamp(2.5rem, 5vw, 4rem)/1.15 Manrope, sans-serif
+}
+
+.hero h1 span {
+    color: var(--gold-primary)
+}
+
+.hero-content>p,
+.section-heading p {
+    color: var(--text-secondary);
+    line-height: 1.7
+}
+
+.hero-content>p {
+    max-width: 480px
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px
+}
+
+.button-primary,
+.button-secondary {
+    display: inline-block;
+    padding: 13px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: .2s
+}
+
+.button-primary {
+    background: var(--gold-primary);
+    color: var(--bg-primary);
+    border: 0
+}
+
+.button-primary:hover {
+    background: var(--gold-hover);
+    transform: translateY(-2px)
+}
+
+.button-secondary {
+    border: 1px solid var(--border-card);
+    color: var(--text-primary)
+}
+
+.button-secondary:hover {
+    background: var(--bg-card)
+}
+
+.hero-image {
+    width: 38%;
+    max-width: 380px
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 12px;
+    opacity: .85
+}
+
+.featured-games {
+    background: var(--bg-secondary)
+}
+
+.section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 32px
+}
+
+.section-heading h2 {
+    margin-top: 10px;
+    font: 700 2rem Manrope, sans-serif
+}
+
+.section-link {
+    color: var(--gold-primary);
+    text-decoration: none;
+    font-weight: 700;
+    white-space: nowrap
+}
+
+.game-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px
+}
+
+.game-card {
+    overflow: hidden;
+    background: var(--bg-card);
+    border: 1px solid var(--border-card);
+    border-radius: 8px;
+    text-decoration: none;
+    transition: transform .2s, border-color .2s
+}
+
+.game-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold-muted)
+}
+
+.game-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3/4;
+    object-fit: cover
+}
+
+.game-info {
+    padding: 14px
+}
+
+.game-info h3 {
+    font: 700 1rem Manrope, sans-serif
+}
+
+.game-info p {
+    margin-top: 6px;
+    color: var(--text-secondary);
+    font-size: .85rem
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px
+}
+
+.feature-card {
+    padding: 28px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-card);
+    border-radius: 8px
+}
+
+.feature-card i {
+    color: var(--gold-primary);
+    font-size: 1.7rem;
+    margin-bottom: 18px
+}
+
+.feature-card h3 {
+    margin-bottom: 10px;
+    font-family: Manrope, sans-serif
+}
+
+.feature-card p {
+    color: var(--text-secondary);
+    line-height: 1.7;
+    font-size: .9rem
+}
+
+.join-section {
+    text-align: center;
+    background: radial-gradient(ellipse at center, #29395155, transparent 70%)
+}
+
+.join-section h2 {
+    font: 700 2rem Manrope, sans-serif
+}
+
+.join-section p {
+    color: var(--text-secondary);
+    margin: 14px 0 24px
+}
+
+@media(max-width:850px) {
+    main section {
+        padding: 55px 7%
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center
+    }
+
+    .hero-content>p {
+        margin: auto
+    }
+
+    .hero-buttons {
+        justify-content: center
+    }
+
+    .hero-image {
+        width: 70%
+    }
+
+    .game-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr
+    }
+}
+
+@media(max-width:500px) {
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column
+    }
+
+    .hero-buttons {
+        flex-wrap: wrap
+    }
+}
