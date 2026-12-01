@@ -76,3 +76,33 @@ body {
     color: var(--text-primary);
     font-family: "Inter", sans-serif;
 }
+
+/* Branding */
+
+.branding .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.branding .logo-image {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.branding .logo-name {
+    font-family: "Manrope", sans-serif;
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--gold-primary);
+}
+
+@media (max-width:850px) {
+
+    .branding {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}

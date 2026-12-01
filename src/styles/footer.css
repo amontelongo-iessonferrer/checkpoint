@@ -13,25 +13,6 @@ footer {
 
 /* Branding */
 
-.footer-branding .logo {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-}
-
-.footer-branding .logo-image {
-    width: 48px;
-    height: 48px;
-    object-fit: contain;
-}
-
-.footer-branding .logo-name {
-    font-family: "Manrope", sans-serif;
-    font-size: 1.5rem;
-    font-weight: 800;
-    color: var(--gold-primary);
-}
-
 .logo-motto {
     margin-top: 12px;
     color: var(--text-secondary);
@@ -58,10 +39,13 @@ footer {
     color: var(--text-primary);
 }
 
+.footer-discover h2 {
+    text-align: center;
+}
+
 .discover-links {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 30px;
+    display: flex;
+    justify-content: space-around;
 }
 
 /* Resources */
@@ -126,7 +110,6 @@ footer {
         text-align: center;
     }
 
-    .footer-branding,
     .footer-discover,
     .footer-resources {
         display: flex;
@@ -134,9 +117,6 @@ footer {
         align-items: center;
     }
 
-    .footer-branding {
-        grid-column: 1 / -1;
-    }
 
     .footer-discover {
         width: 100%;
@@ -148,7 +128,6 @@ footer {
     }
 
     .discover-links {
-        justify-content: space-between;
         width: 100%;
     }
 
